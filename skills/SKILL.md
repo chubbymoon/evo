@@ -1,7 +1,7 @@
 ---
 name: evo
 description: "项目开发模式-延续机制。默认常驻：开新项目、项目判断、保存成果、版本管理、延续工作"
-version: "2.4.2"
+version: "2.4.3"
 agent_created: true
 ---
 

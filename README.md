@@ -25,12 +25,11 @@
 
 ## 结构
 
-下面是**发布版仓库**的布局：仓库根是门面，skill 本体统一收在 `skills/` 下。
-（两份本地副本是包内平铺布局，`SKILL.md`、`references/`、`templates/` 直接在根，见「副本关系」。）
+仓库根是门面，skill 本体统一收在 `skills/` 下；装进 skills 目录后是包内平铺布局（`SKILL.md`、`references/`、`templates/` 直接在根）。
 
 ```
 evo/
-├── README.md                       本文件：背景、原则、结构、部署、副本关系、平台自检、稳定运行
+├── README.md                       本文件：背景、原则、结构、部署、平台自检、稳定运行
 ├── LICENSE                         MIT
 ├── .gitignore
 └── skills/                         skill 本体（安装时把这里的内容放进 skills 目录的 evo/）
@@ -53,7 +52,7 @@ evo/
 
 1. **填路径**：`SKILL.md` 目前只写了「总项目文件夹路径由用户指定，无则问一次记住」，**没有 `<待指定>` 占位符，也没有预置路径**；首次使用时问一次实际绝对路径并补写进该节即可（旧文档里出现过的 `D:\Projects\WorkBuddy` 仅为示例，勿直接沿用）
 2. **建骨架**：在总项目文件夹下建 `项目目录.md`、`_项目框架/`、`_归档项目/`、`_临时项目/`（字段底线见 `skills/templates/`，目录结构见 `skills/references/项目结构.md`，可直接复制的骨架在 `skills/templates/`）
-3. **放权威副本**：把 `skills/` 下的内容复制成 `_项目框架\evo\`（本地副本是包内平铺布局，`SKILL.md` 直接在根），并在 `_项目框架\` 执行 `git init`
+3. **建框架目录**：在 `_项目框架\` 下建 `evo\`，把 `skills/` 下的内容放进去（`SKILL.md` 直接在根），并在 `_项目框架\` 执行 `git init`
 4. **安装**：把 `skills/` 下的内容复制到 skills 目录（Windows：`%USERPROFILE%\.workbuddy\skills\evo\`）；Mac/Linux：`~/.workbuddy/skills/evo/`
 5. **平台自检**：按 `skills/references/Agent平台自检清单.md` 填一次，结果写入 `_项目框架/平台自检.md`
 6. **校验**：重开会话，说「新开一个项目」，确认 skill 被唤起、能读到总项目文件夹、能建出项目骨架
