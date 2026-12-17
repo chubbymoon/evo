@@ -38,10 +38,10 @@ evo/
     │   ├── 项目澄清.md              澄清项目的起源、目标及期待的框架
     │   └── 项目结构.md              总项目文件夹与单项目目录结构
     └── templates/                  模板和参考文件（按需查阅）
-        ├── README（面向项目）.md     <项目名>/README.md
-        ├── README（面向产品）.md     <模块名>/README.md
+        ├── PROJECT.md              项目说明
+        ├── README.md               程序/成果说明
         ├── 项目目录.md             <总项目文件夹>/项目目录.md
-        ├── plan.md                 <项目名>/plan.md
+        ├── plan.md                 
         └── LOG.md                  <项目名>/log/LOG-<会话标识>.md
 ```
 
