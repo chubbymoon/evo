@@ -38,7 +38,7 @@ powershell -ExecutionPolicy Bypass -File .\初始化.ps1 -Target "D:\Projects\�
 
 # 2. 填 过程\记忆\MEMORY.md ：红线 / 习惯 / 坑
 
-# 3. 在项目根 PROJECT.md（旧项目可用 README.md）加一节 `## 记忆`，三行指针（见下）
+# 3. 在项目根 PROJECT.md（旧项目可用 README.md）的「项目组成」表加一行「记忆」
 ```
 
 日常两个开关（**不建、不改内容**）：
@@ -73,14 +73,10 @@ MEMORY.md : 36 行 / 2259 字节（上限 80 行 / 6144 字节）行=OK 字节=O
 2. `-Check` 用 SHA256 比「项目那份 vs 套件那份」，不一致就 `WARN … 已过期`；
 3. `-RefreshSpec` 一键刷新，只动规范、不动记忆内容。
 
-PROJECT.md（或旧项目的 README.md）里加的三行：
+在 PROJECT.md 的「项目组成」表里加一行（旧项目有根 README.md 的，同样登记）：
 
 ```markdown
-## 记忆
-
-- 项目记忆与习惯：`过程\记忆\MEMORY.md`
-- 检索：`过程\记忆\索引.md`
-- 条目：`过程\记忆\条目\`（默认不读，按索引取）
+| 记忆 | `过程\记忆\` | 先读 `MEMORY.md`；检索 `索引.md` |
 ```
 
 ## 与平台入口的分工（容易混）
