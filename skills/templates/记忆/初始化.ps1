@@ -6,7 +6,7 @@
   [switch]$Force
 )
 
-# 在目标项目里建 过程\记忆\ 四件，并从模板初始化 MEMORY.md / 索引.md。
+# 在目标项目里建 过程\记忆\ 目录与基础文件，并从模板初始化 MEMORY.md / 索引.md。
 # 幂等：已存在的文件不动（除非 -Force，会覆盖内容、不可恢复）。
 # 只读本脚本所在目录的 模板\，不碰项目里的任何其它文件。
 #
@@ -161,6 +161,6 @@ foreach ($p in $pairs) {
 
 Write-Output ""
 Write-Output "DONE 记忆库就绪：$memDir"
-Write-Output "     下一步：填 MEMORY.md 的红线/习惯/事实/坑，索引按需补行。"
+Write-Output "     下一步：填 MEMORY.md 的红线/习惯/坑，索引按需补行。"
 Write-Output "     自检：.\初始化.ps1 -Target `"$Target`" -Check"
 exit 0

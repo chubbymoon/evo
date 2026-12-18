@@ -41,6 +41,7 @@ evo/
         ├── PROJECT.md              项目说明
         ├── README.md               程序/成果说明
         ├── 项目目录.md             <总项目文件夹>/项目目录.md
+        ├── 记忆/                  项目记忆模板（MEMORY.md / 索引.md / 规范.md / 初始化.ps1）
         ├── plan.md                 
         └── LOG.md                  <项目名>/log/LOG-<会话标识>.md
 ```
