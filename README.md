@@ -31,6 +31,8 @@
 evo/
 ├── README.md                       本文件：背景、原则、结构、部署等
 ├── LICENSE                         MIT
+├── tools/
+│   └── check_docs.py               仓库维护：文档路径校验（不随 skill 安装）
 └── skills/                         skill 本体（安装时把这里的内容放进 skills 目录的 evo/）
     ├── SKILL.md                    主文件：原则、意识、执行参考等
     ├── references/                 规则与判定参考（按需查阅）
@@ -52,6 +54,14 @@ evo/
 1. **指定路径**：首次使用前询问用户“总项目文件夹”的路径，替换 `SKILL.md` 中「总项目文件夹路径由用户指定，无则问一次记住」中的内容。
 2. **安装**：把 `skills/` 中的内容复制到所用 Agent 平台的 skills 目录（如 `~/.claude/skills/evo/`、`%USERPROFILE%\.workbuddy\skills\evo\` 等）
 3. **校验**：重开会话，说「新开一个项目」，确认 skill 被唤起、能读到总项目文件夹。
+
+## 维护校验
+
+```
+python tools/check_docs.py
+```
+
+只读检查 README 结构树、Markdown 相对链接、文档中写出的仓库路径是否都存在；失败 exit 1。提交/发布前先跑它。
 
 ## 稳定运行
 
